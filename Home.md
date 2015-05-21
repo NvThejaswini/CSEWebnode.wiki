@@ -11,10 +11,7 @@ http://getbootstrap.com/
 
 ### Home Page
 ![](http://i44.photobucket.com/albums/f4/NvThejaswini/1_zpswiymps6y.jpg)
-
 ### Login Page
-
 ![](http://i44.photobucket.com/albums/f4/NvThejaswini/1_zpsjdrcbq9i.jpg?t=1432129533)
 ### User Page
-
 ![](http://i44.photobucket.com/albums/f4/NvThejaswini/1_zpsgmw20qxc.jpg?t=1432129596)
